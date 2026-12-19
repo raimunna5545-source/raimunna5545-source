@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login - Rai Work Connect</title>
+</head>
+<body>
+    <h2>Login to Your Account</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Login</button>
+    </form>
+    <p>New user? <a href="/signup/">Create Account</a></p>
+</body>
+</html>

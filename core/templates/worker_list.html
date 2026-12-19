@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Available Workers</title>
+<style>
+body{font-family:Arial;background:#f4f7fb;padding:20px}
+.card{background:white;padding:18px;margin:12px 0;border-radius:10px}
+h2{color:#087f5b}
+</style>
+</head>
+<body>
+<h2>Available Workers</h2>
+
+{% for w in workers %}
+<div class="card">
+<h3>{{ w.name }}</h3>
+<p>Skill: {{ w.skill }}</p>
+<p>Location: {{ w.location }}</p>
+<p>Mobile: {{ w.mobile }}</p>
+<a href="tel:{{ w.mobile }}">Call Worker</a>
+<a href="https://wa.me/91{{ w.mobile }}">WhatsApp</a>
+</div>
+{% empty %}
+<p>अभी कोई Worker Registered नहीं है।</p>
+{% endfor %}
+
+</body>
+</html>

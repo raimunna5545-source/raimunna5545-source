@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worker Registration</title>
+<style>
+body{font-family:Arial;background:#f4f7fb;padding:20px}
+.box{max-width:420px;margin:auto;background:white;padding:22px;border-radius:12px}
+input,button{width:100%;padding:13px;margin:10px 0;box-sizing:border-box}
+button{background:#087f5b;color:white;border:0;border-radius:7px}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Worker Registration</h2>
+<form method="POST">
+{% csrf_token %}
+<input name="name" placeholder="पूरा नाम" required>
+<input name="mobile" placeholder="मोबाइल नंबर" required>
+<input name="skill" placeholder="आपका काम (Welder, Helper etc.)" required>
+<input name="location" placeholder="आपका शहर" required>
+<button type="submit">Register Now</button>
+</form>
+</div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contractor Registration</title>
+<style>
+body{font-family:Arial;background:#f4f7fb;padding:20px}
+.card{background:white;padding:25px;border-radius:15px;max-width:600px;margin:auto}
+input{width:100%;padding:15px;margin:10px 0;box-sizing:border-box;font-size:16px}
+button{width:100%;padding:15px;background:#087f5b;color:white;border:0;border-radius:8px;font-size:18px}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>Contractor Registration</h2>
+<form method="POST">
+{% csrf_token %}
+<input name="name" placeholder="पूरा नाम" required>
+<input name="company" placeholder="कंपनी का नाम" required>
+<input name="mobile" placeholder="मोबाइल नंबर" required>
+<input name="location" placeholder="आपका शहर" required>
+<input name="workers_required" type="number" min="1" placeholder="कितने मजदूर चाहिए?" required>
+<button type="submit">Register Now</button>
+</form>
+</div>
+</body>
+</html>

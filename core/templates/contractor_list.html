@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contractor List</title>
+</head>
+<body>
+    <h1>Registered Contractors</h1>
+
+    {% for contractor in contractors %}
+        <hr>
+        <h3>{{ contractor.name }}</h3>
+        <p>Company: {{ contractor.company }}</p>
+        <p>Mobile: {{ contractor.mobile }}</p>
+        <p>Location: {{ contractor.location }}</p>
+        <p>Workers Required: {{ contractor.workers_required }}</p>
+    {% empty %}
+        <p>No contractors registered yet.</p>
+    {% endfor %}
+
+</body>
+</html>
