@@ -1,0 +1,17 @@
+asgiref==3.13.0
+blinker==1.9.0
+click==8.5.1
+Django==6.1.3
+Flask==3.1.3
+gunicorn==27.0.1
+itsdangerous==2.2.0
+Jinja2==3.1.6
+markdown-it-py==4.3.0
+MarkupSafe==3.0.4
+mdurl==0.1.2
+Pygments==2.21.0
+rich==15.0.0
+sqlparse==0.6.1
+tzdata==2026.6
+Werkzeug==3.1.9
+whitenoise==6.12.0
